@@ -2,14 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-@import '@blueprintjs/icons/lib/css/blueprint-icons.css';
-@import '@blueprintjs/core/lib/css/blueprint.css';
-@import '@blueprintjs/datetime2/lib/css/blueprint-datetime2.css';
-@import '@blueprintjs/datetime/lib/css/blueprint-datetime.css';
-@import '@blueprintjs/select/lib/css/blueprint-select.css';
-@import 'react-loading-skeleton/dist/skeleton.css';
-@import 'slick-carousel/slick/slick-theme.css';
-
 body {
   margin: 0;
   font-family: "Instrument" sans-serif;
@@ -170,7 +162,7 @@ textarea {
 @import "@blueprintjs/core/lib/css/blueprint.css";
 @import "@blueprintjs/datetime/lib/css/blueprint-datetime.css"; */
 
-.bp5-daterangepicker-calendars {
+.bp6-daterangepicker-calendars {
   display: flex;
   gap: 24px;
 }
@@ -188,31 +180,31 @@ textarea {
   z-index: 999;
 }
 
-.bp5-overlay-content {
+.bp6-overlay-content {
   z-index: 9999
 }
 
-.bp5-datepicker {
+.bp6-datepicker {
   border: 1px solid #E8E8E9;
   padding: 0;
   border-radius: 4px;
 }
 
 
-.bp5-divider {
+.bp6-divider {
   margin: 0;
 }
 
-.bp5-input-group {
+.bp6-input-group {
   border: none;
   padding: 2px;
 }
 
-.bp5-datepicker-caption {
+.bp6-datepicker-caption {
   margin: 0 47px 5px 25px;
 }
 
-.bp5-input {
+.bp6-input {
   color: var(--paragraph) !important;
   border-radius: 8px;
   border: 0.5px solid var(--neutral-300);
@@ -221,7 +213,7 @@ textarea {
   height: 48px;
 }
 
-.bp5-datepicker-month-select select {
+.bp6-datepicker-month-select select {
   border: none;
   padding: 0;
   -moz-appearance: auto;
@@ -232,7 +224,7 @@ textarea {
   padding-right: 3px;
 }
 
-.bp5-datepicker-year-select select {
+.bp6-datepicker-year-select select {
   padding: 0;
   -moz-appearance: auto;
   -webkit-appearance: auto;
@@ -241,28 +233,28 @@ textarea {
   width: 76px;
 }
 
-.bp5-html-select.bp5-minimal select:hover,
-.bp5-html-select.bp5-minimal select:active,
-.bp5-html-select.bp5-minimal select:hover,
-.bp5-html-select.bp5-minimal select:active {
+.bp6-html-select.bp6-minimal select:hover,
+.bp6-html-select.bp6-minimal select:active,
+.bp6-html-select.bp6-minimal select:hover,
+.bp6-html-select.bp6-minimal select:active {
   background-color: var(--neutral-100);
 }
 
-.bp5-html-select.bp5-minimal span {
+.bp6-html-select.bp6-minimal span {
   display: none;
 }
 
-.bp5-datepicker-caption {
+.bp6-datepicker-caption {
   justify-content: center;
   font-size: 14px;
   color: var(--paragraph);
 }
 
-.bp5-datepicker-navbar.DayPicker-NavBar {
+.bp6-datepicker-navbar.DayPicker-NavBar {
   margin-top: 3px;
 }
 
-.bp5-button.bp5-minimal:hover {
+.bp6-button.bp6-minimal:hover {
   background-color: var(--neutral-100);
 }
 
@@ -276,7 +268,7 @@ textarea {
   color: var(--paragraph);
 }
 
-.bp5-button.bp5-minimal.rdp-day {
+.bp6-button.bp6-minimal.rdp-day {
   padding: 16px
 }
 
@@ -285,7 +277,7 @@ textarea {
   color: var(--paragraph);
 }
 
-.bp5-datepicker .rdp-cell:focus {
+.bp6-datepicker .rdp-cell:focus {
   background-color: white;
   border: 1px solid var(--blue-500);
   font-weight: 700;
@@ -293,78 +285,78 @@ textarea {
   color: var(--paragraph);
 }
 
-.bp5-datepicker .rdp-cell:active {
+.bp6-datepicker .rdp-cell:active {
   color: var(--white);
 }
 
-.bp5-datepicker .bp5-button.bp5-minimal.rdp-day.rdp-day_selected {
+.bp6-datepicker .bp6-button.bp6-minimal.rdp-day.rdp-day_selected {
   background-color: var(--blue-500);
   border: 1px solid var(--blue-500);
   font-weight: 700;
 }
 
-.bp5-datepicker .bp5-button.bp5-minimal.rdp-day.rdp-day_selected:hover {
+.bp6-datepicker .bp6-button.bp6-minimal.rdp-day.rdp-day_selected:hover {
   background-color: var(--blue-500);
   border: 1px solid white;
   font-weight: 700;
   color: white;
 }
 
-.bp5-datepicker .bp5-button.bp5-minimal.rdp-day.rdp-day_selected:active,
-.bp5-datepicker .bp5-button.bp5-minimal.rdp-day.rdp-day_selected:focus {
+.bp6-datepicker .bp6-button.bp6-minimal.rdp-day.rdp-day_selected:active,
+.bp6-datepicker .bp6-button.bp6-minimal.rdp-day.rdp-day_selected:focus {
   color: white;
 }
 
-.bp5-menu-item {
+.bp6-menu-item {
   font-size: 14px;
   color: var(--paragraph);
   padding: 12px;
 }
 
-.bp5-menu-item:hover {
+.bp6-menu-item:hover {
   background-color: var(--neutral-100);
 }
 
-.bp5-datepicker.bp5-datepicker-highlight-current-day .rdp-day.rdp-day_today {
+.bp6-datepicker.bp6-datepicker-highlight-current-day .rdp-day.rdp-day_today {
   border: none;
 }
 
-.bp5-datepicker .bp5-button.bp5-minimal.rdp-day.rdp-day_today:hover {
+.bp6-datepicker .bp6-button.bp6-minimal.rdp-day.rdp-day_today:hover {
   color: var(--blue-500);
 }
 
-.bp5-datepicker .bp5-button.bp5-minimal.rdp-day.rdp-day_selected.rdp-day_today:hover {
+.bp6-datepicker .bp6-button.bp6-minimal.rdp-day.rdp-day_selected.rdp-day_today:hover {
   color: white;
 }
 
 
-.bp5-html-select.bp5-minimal.bp5-datepicker-year-select select option,
-.bp5-html-select.bp5-minimal.bp5-datepicker-month-select select option {
+.bp6-html-select.bp6-minimal.bp6-datepicker-year-select select option,
+.bp6-html-select.bp6-minimal.bp6-datepicker-month-select select option {
   font-size: 14px;
   line-height: 15px;
   font-family: Inter, sans-serif;
   color: var(--paragraph);
 }
 
-.bp5-button.bp5-minimal.rdp-day.rdp-day_selected.rdp-day_range_middle {
+.bp6-button.bp6-minimal.rdp-day.rdp-day_selected.rdp-day_range_middle {
   background-color: var(--blue-100);
   color: var(--paragraph);
   border: 1px solid var(--blue-100);
   font-weight: 400;
 }
 
-.bp5-button.bp5-minimal.rdp-day.rdp-day_selected.rdp-day_range_middle:hover,
-.bp5-button.bp5-minimal.rdp-day.rdp-day_hovered_end {
+.bp6-button.bp6-minimal.rdp-day.rdp-day_selected.rdp-day_range_middle:hover,
+.bp6-button.bp6-minimal.rdp-day.rdp-day_hovered_end {
   background-color: var(--blue-100);
   color: var(--paragraph);
   border: 1px solid var(--blue-500);
 }
 
-.bp5-button.bp5-minimal.rdp-day.rdp-day_hovered_end {
+.bp6-button.bp6-minimal.rdp-day.rdp-day_hovered_end {
   font-weight: 700;
 }
 
-.bp5-menu.bp5-daterangepicker-shortcuts {
+.bp6-menu.bp6-daterangepicker-shortcuts {
   max-height: 280px;
   overflow: auto;
   direction: rtl;
@@ -384,54 +376,54 @@ textarea {
   border-radius: 5px;
 }
 
-.bp5-input-group,
-.bp5-control-group.bp5-date-range-input> :first-child {
+.bp6-input-group,
+.bp6-control-group.bp6-date-range-input> :first-child {
   padding: 0px;
   margin: 0px;
   width: 130px;
 }
 
-.bp5-control-group.bp5-date-range-input> :last-child {
+.bp6-control-group.bp6-date-range-input> :last-child {
   width: 130px;
 }
 
-.bp5-control-group.bp5-date-range-input> :first-child>input,
-.bp5-control-group.bp5-date-range-input> :last-child>input {
+.bp6-control-group.bp6-date-range-input> :first-child>input,
+.bp6-control-group.bp6-date-range-input> :last-child>input {
   box-shadow: none;
   height: 46px;
   padding-top: 20px;
   padding-bottom: 10px;
 }
 
-.bp5-control-group.bp5-date-range-input> :first-child>input {
+.bp6-control-group.bp6-date-range-input> :first-child>input {
   border-right: 0px;
   border-top-right-radius: 0px;
   border-bottom-right-radius: 0px;
 }
 
-.bp5-control-group.bp5-date-range-input> :last-child>input {
+.bp6-control-group.bp6-date-range-input> :last-child>input {
   border-left: 0px;
   border-top-left-radius: 0px;
   border-bottom-left-radius: 0px;
 }
 
-.bp5-control-group:focus-within input {
+.bp6-control-group:focus-within input {
   border: 1px solid var(--blue-500);
 }
 
-.bp5-control-group>.bp5-input-group.bp5-intent-danger {
+.bp6-control-group>.bp6-input-group.bp6-intent-danger {
   border: none;
 }
 
-.bp5-input-group.bp5-intent-danger .bp5-input:focus {
+.bp6-input-group.bp6-intent-danger .bp6-input:focus {
   box-shadow: none !important;
 }
 
-.bp5-input:focus {
+.bp6-input:focus {
   box-shadow: none !important;
 }
 
-.bp5-control-group~label {
+.bp6-control-group~label {
   position: absolute;
   top: 0.80rem;
   z-index: 10;
@@ -439,21 +431,21 @@ textarea {
   transition-duration: 300ms;
 }
 
-.bp5-control-group:focus-within~label {
+.bp6-control-group:focus-within~label {
   color: var(--blue-500);
   transform: scale(.75) translateY(-1rem);
   transition-duration: 300ms;
 }
 
-#icon~.bp5-control-group.bp5-date-range-input> :first-child {
+#icon~.bp6-control-group.bp6-date-range-input> :first-child {
   width: 160px;
 }
 
-#icon~.bp5-input-group>input {
+#icon~.bp6-input-group>input {
   padding-left: 3rem;
 }
 
-#icon~.bp5-control-group.bp5-date-range-input> :first-child>input {
+#icon~.bp6-control-group.bp6-date-range-input> :first-child>input {
   padding-left: 3.5rem;
 }
 
@@ -461,7 +453,7 @@ textarea {
   z-index: 10;
 }
 
-.bp4-control-group.bp5-date-range-input> :first-child::after {
+.bp4-control-group.bp6-date-range-input> :first-child::after {
   content: "";
   display: inline-block;
   height: 0.5em;
@@ -476,49 +468,49 @@ textarea {
   z-index: 999;
 }
 
-div#group-input-calendar:has(div.bp5-control-group > div.bp5-intent-danger)>#icon,
-div#group-input-calendar:has(div.bp5-intent-danger)>#icon {
+div#group-input-calendar:has(div.bp6-control-group > div.bp6-intent-danger)>#icon,
+div#group-input-calendar:has(div.bp6-intent-danger)>#icon {
   color: var(--dangerous-500)
 }
 
-div.bp5-control-group:has(div.bp5-intent-danger)>.bp5-input-group>input,
-div.bp5-intent-danger>input,
-div.bp5-intent-danger>input:focus,
-div.bp5-intent-danger~div.bp5-input-group input {
+div.bp6-control-group:has(div.bp6-intent-danger)>.bp6-input-group>input,
+div.bp6-intent-danger>input,
+div.bp6-intent-danger>input:focus,
+div.bp6-intent-danger~div.bp6-input-group input {
   border-color: var(--dangerous-500)
 }
 
 
-.bp5-input-group>input {
+.bp6-input-group>input {
   box-shadow: none;
   height: 46px;
   padding-top: 20px;
   padding-bottom: 10px;
 }
 
-.bp5-input-group:focus-within input {
+.bp6-input-group:focus-within input {
   border: 1px solid var(--blue-500);
 }
 
-.bp5-input-group~label {
+.bp6-input-group~label {
   top: 1rem;
   z-index: 10;
   transform-origin: 0;
   transition-duration: 300ms;
 }
 
-.bp5-input-group:focus-within~label {
+.bp6-input-group:focus-within~label {
   color: var(--blue-500);
   transform: scale(.75) translateY(-1rem);
   transition-duration: 300ms;
 }
 
-div.bp5-input-group {
+div.bp6-input-group {
   width: 100%;
 }
 
-.bp5-menu-item.bp5-selected,
-.bp5-menu-item.bp5-selected:hover {
+.bp6-menu-item.bp6-selected,
+.bp6-menu-item.bp6-selected:hover {
   background-color: var(--blue-500);
   font-weight: bold;
   color: white;
@@ -555,25 +547,33 @@ div.bp5-input-group {
   color: var(--blue-500)
 }
 
-.bp5-datepicker .rdp-month {
+.bp6-datepicker .rdp-month {
   margin: 0px;
 }
 
-.bp5-popover .bp5-popover-arrow {
-  height: 0;
-  width: 0;
-  position: static
+/* Fix popover positioning */
+.bp6-popover-wrapper {
+  position: relative !important;
 }
 
-.bp5-popover .bp5-popover-arrow::before {
-  box-shadow: none;
+.bp6-popover {
+  position: absolute !important;
 }
 
-.bp5-datepicker .rdp-day:not([disabled]):not(.rdp-day_selected):hover {
+.date-picker-popover.bp6-popover {
+  position: absolute !important;
+  top: 100% !important;
+  left: 0 !important;
+  transform: none !important;
+  margin-top: var(--popover-offset-y, 4px) !important;
+  margin-left: var(--popover-offset-x, 0px) !important;
+}
+
+.bp6-datepicker .rdp-day:not([disabled]):not(.rdp-day_selected):hover {
   background-color: white;
 }
 
-.bp5-button.bp5-minimal.rdp-day.rdp-day_selected.rdp-day_today.rdp-day_range_middle:hover {
+.bp6-button.bp6-minimal.rdp-day.rdp-day_selected.rdp-day_today.rdp-day_range_middle:hover {
   font-weight: 700;
   color: var(--blue-500);
 }
@@ -601,13 +601,13 @@ div.bp5-input-group {
 
 
 
-.bp5-datepicker:not(.bp5-daterangepicker) .bp5-button.bp5-minimal.bp5-datepicker-nav-button.bp5-datepicker-nav-button-previous {
+.bp6-datepicker:not(.bp6-daterangepicker) .bp6-button.bp6-minimal.bp6-datepicker-nav-button.bp6-datepicker-nav-button-previous {
   position: absolute;
   right: 201px;
   top: -14px;
 }
 
-.bp5-datepicker:not(.bp5-daterangepicker) .bp5-button.bp5-minimal.bp5-datepicker-nav-button.bp5-datepicker-nav-button-next {
+.bp6-datepicker:not(.bp6-daterangepicker) .bp6-button.bp6-minimal.bp6-datepicker-nav-button.bp6-datepicker-nav-button-next {
   position: absolute;
   top: -14px;
   left: -12px;

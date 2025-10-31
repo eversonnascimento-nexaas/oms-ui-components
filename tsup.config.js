@@ -8,7 +8,7 @@ export default defineConfig((options) => ({
   // Só limpa em build de produção, não em watch mode
   clean: !options.watch,
   minify: true,
-  external: ["react", "react-dom"],
+  external: ["react", "react-dom", "react-hook-form"],
   // Permite importar imagens como módulos
   loader: {
     ".png": "dataurl",

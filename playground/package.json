@@ -10,9 +10,19 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@blueprintjs/core": "^6.3.2",
+    "@blueprintjs/datetime": "^6.0.6",
+    "@blueprintjs/datetime2": "^3.0.6",
+    "@blueprintjs/icons": "^6.2.0",
+    "@blueprintjs/select": "^6.0.6",
+    "@iconscout/unicons": "^4.2.0",
+    "date-fns": "^2.30.0",
     "oms-ui-components": "file:..",
     "react": "^19.1.1",
-    "react-dom": "^19.1.1"
+    "react-dom": "^19.1.1",
+    "react-hook-form": "^7.65.0",
+    "react-loading-skeleton": "^3.5.0",
+    "slick-carousel": "^1.8.1"
   },
   "devDependencies": {
     "@eslint/js": "^9.36.0",

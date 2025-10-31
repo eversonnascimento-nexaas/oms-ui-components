@@ -9,6 +9,10 @@ export default defineConfig({
     alias: {
       'oms-ui-components/styles.css': path.resolve(__dirname, '../dist/index.css'),
       'oms-ui-components': path.resolve(__dirname, '../dist/index.js'),
+      // Force single React instance
+      'react': path.resolve(__dirname, './node_modules/react'),
+      'react-dom': path.resolve(__dirname, './node_modules/react-dom'),
     },
+    dedupe: ['react', 'react-dom'],
   },
 })
