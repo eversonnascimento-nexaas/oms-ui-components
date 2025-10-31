@@ -10,7 +10,7 @@ function App() {
       <Button variant="outline" style={{cursor: "pointer"}} size="md">Carregando</Button>
       <Logo className="logo" />
       <RocketIcon style={{width: "60px", height: "260px"}} />
-      <Input name="name" placeholder="Digite seu nome" icon={<SpinnerIcon />} />
+      <Input  type="text" name="name"  icon={<SpinnerIcon />} label="name" />
     </main>
   );
 }

@@ -74,6 +74,11 @@ export const Input = ({
     error: "border-dangerous-500 text-dangerous-500",
   };
 
+  const inlineStyles = {
+    inputWithIcon: { paddingLeft: '48px' },
+    labelWithIcon: { left: '3rem' },
+  };
+
   const input = name ? document?.getElementById(name) : null;
   return (
     <div className="relative">
@@ -84,12 +89,12 @@ export const Input = ({
           name={name}
           value={value}
           defaultValue={defaultValue}
+          style={((!label && placeholder && icon) || icon) ? inlineStyles.inputWithIcon : undefined}
           className={clsx({
             [styles.error]: hasError,
             [styles.input]: true,
             ["pr-10"]: clearField,
             ["pr-2"]: !clearField,
-            ["pl-[48px]"]: (!label && placeholder && icon) || icon,
           })}
           placeholder={!label && placeholder ? placeholder : " "}
           onChange={onChange}
@@ -120,10 +125,10 @@ export const Input = ({
           </div>
         )}
         <label
+          style={icon ? inlineStyles.labelWithIcon : undefined}
           className={clsx(
             {
               [styles.label]: true,
-              ["left-[3rem]"]: icon,
               ["left-2.5"]: !icon,
             },
             "cursor-text whitespace-nowrap text-ellipsis overflow-hidden pointer-events-none"
