@@ -1,0 +1,71 @@
+{
+  "name": "oms-ui-components",
+  "version": "1.0.0",
+  "description": "A React component library with Tailwind CSS",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./styles.css": "./dist/index.css"
+  },
+  "scripts": {
+    "build:css": "postcss src/styles/index.css -o dist/index.css --verbose",
+    "build": "tsup && npm run build:css",
+    "dev": "concurrently \"tsup --watch\" \"postcss src/styles/index.css -o dist/index.css --watch\"",
+    "dev:css": "postcss src/styles/index.css -o dist/index.css --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0",
+    "react-dom": "^18.0.0 || ^19.0.0"
+  },
+  "keywords": [
+    "react",
+    "components",
+    "ui",
+    "tailwind",
+    "tailwindcss",
+    "design-system"
+  ],
+  "author": "",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "homepage": "",
+  "type": "module",
+  "dependencies": {
+    "@blueprintjs/core": "^6.3.2",
+    "@blueprintjs/datetime": "^6.0.6",
+    "@blueprintjs/datetime2": "^3.0.6",
+    "@blueprintjs/icons": "^6.2.0",
+    "@blueprintjs/select": "^6.0.6",
+    "clsx": "^2.1.1",
+    "react": "^18.0.0 || ^19.0.0",
+    "react-dom": "^18.0.0 || ^19.0.0",
+    "react-hook-form": "^7.65.0",
+    "react-loading-skeleton": "^3.5.0",
+    "slick-carousel": "^1.8.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.16",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "autoprefixer": "^10.4.21",
+    "concurrently": "^9.2.1",
+    "postcss": "^8.5.6",
+    "postcss-cli": "^11.0.1",
+    "tailwindcss": "^4.1.16",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.3"
+  }
+}

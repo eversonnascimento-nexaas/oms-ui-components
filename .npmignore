@@ -1,0 +1,29 @@
+# Arquivos de desenvolvimento
+src/
+public/
+playground/
+*.log
+*.tsbuildinfo
+
+# Configurações
+tsconfig.json
+tsup.config.js
+postcss.config.js
+tailwind.config.js
+.eslintrc*
+.prettierrc*
+
+# Git e IDE
+.git
+.gitignore
+.vscode
+.idea
+
+# Testes
+__tests__/
+*.test.*
+*.spec.*
+
+# Outros
+node_modules/
+.DS_Store
